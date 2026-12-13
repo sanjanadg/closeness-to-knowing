@@ -1,4 +1,4 @@
-# closeness-to-knowing
+# Estimating Closeness to Knowing
 
 People routinely estimate how far they are from understanding
 something new, even when they have never seen the material
@@ -22,3 +22,5 @@ many more examples they need, on trials chosen to maximize
 this disagreement.
 
 The code for the pilot experiment can be found here: https://github.com/MaeveZim/concept-pilot
+
+Final Project for MIT 9.66/6.4120 Computational Cognitive Science. 
